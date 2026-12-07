@@ -39,6 +39,12 @@ Education: **MS, Business Analytics, UT Dallas** (Aug 2022 — May 2024) · **BT
 
 What I have been building most recently. Public projects link to their repos; private projects are teased below — no link, just a look at what is coming.
 
+### [Hari's Guide](https://github.com/harikrishnad1997/haris-guide)
+Turns road trips, city walks and commutes into narrated history tours — 30,000+ US landmarks, museums, parks, historic districts and film locations, with route discovery, walking tours, movie filming locations and an AI guide. iPhone app on TestFlight (iOS 17+), with an interactive demo and screenshots on its [site](https://harikrishnad1997.github.io/haris-guide/). Tools: Swift, SwiftUI, LLMs, Knowledge Graph.
+
+### [SKVC Shloka](https://github.com/harikrishnad1997/skvc-shloka)
+Learn Sanskrit stotras verse by verse, with chant — 14 stotras and 980 verses including all 700 of the Bhagavad Gītā, with synced lyrics in eight scripts, follow-my-chanting, and a Temple tab for Sri Krishna Vrundavana Chicago. Free beta on iPhone and Android. Tools: Swift, Kotlin, on-device speech recognition.
+
 ### [YouTube Scraper Map](https://github.com/harikrishnad1997/YouTube-Scarpper-Map)
 An interactive map and bot to navigate FoodLoversTV YouTube reviews, with a GraphRAG AI Food Concierge that answers questions with verified restaurant facts, dishes, prices, locations, and YouTube review links. Tools: Python, Streamlit, Knowledge Graph, Google Gemini.
 
@@ -57,7 +63,6 @@ A chatbot that answers questions about my professional and educational backgroun
 ### Private projects — a teaser
 These are in private repos, so there is no public link yet — just a peek at what is in progress.
 
-- **RouteLandmarkExplorer** — AI-powered iOS route planner and landmark discovery app (Swift / SwiftUI, 22,434 landmarks). Private.
 - **Dispute Court** (courtroom-drama) — an AI courtroom drama, built with FastAPI and LangGraph. Private.
 - **Birthday Quiz App** — a birthday quiz app, built with Rork (TypeScript). Private.
 - **Notion Editor** — a Notion-style editor. Private — more to come.
