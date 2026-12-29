@@ -110,15 +110,15 @@ These are in private repos, so there is no public link yet — just a peek at wh
 <p align="center">
   Visitor count
   <br/>
-  <img src="https://profile-counter.glitch.me/harikrishnad1997/count.svg" />
+  <img src="https://komarev.com/ghpvc/?username=harikrishnad1997&label=Visitor%20count&color=blueviolet&style=flat" alt="Visitor count" />
 </p>
 
 
 **Stats**
 
-![Hari's github stats](https://github-readme-stats.vercel.app/api?username=harikrishnad1997&show_icons=true&theme=dark)
+![Hari's github stats](https://github-stats-extended.vercel.app/api?username=harikrishnad1997&show_icons=true&theme=dark)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harikrishnad1997&layout=compact&theme=dark)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=harikrishnad1997&layout=compact&theme=dark)
 ---
 
 <a href="mailto:harikrish0607@gmail.com"  target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
